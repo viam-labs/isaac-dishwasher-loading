@@ -1,0 +1,6 @@
+numpy==2.6.0
+scipy==1.18.1
+usd-core==26.11
+pillow==13.0.0
+pytest==9.2.0
+viam-sdk==0.86.1

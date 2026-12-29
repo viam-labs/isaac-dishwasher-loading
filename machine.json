@@ -1,0 +1,402 @@
+{
+ "modules": [
+  {
+   "type": "registry",
+   "name": "isaac-sim",
+   "module_id": "viam-labs:isaac-sim",
+   "version": "0.0.8",
+   "first_run_timeout": "2h0m0s"
+  },
+  {
+   "type": "registry",
+   "name": "YOUR_MODULE",
+   "module_id": "YOUR_NAMESPACE:YOUR_MODULE",
+   "version": "latest"
+  }
+ ],
+ "packages": [
+  {
+   "name": "dishwasher-loading-scene",
+   "package": "YOUR_ORG_ID/dishwasher-loading-scene",
+   "type": "archive",
+   "version": "YOUR_VERSION"
+  }
+ ],
+ "components": [
+  {
+   "name": "sim-world",
+   "api": "rdk:component:generic",
+   "model": "viam-labs:isaac-sim:world",
+   "attributes": {
+    "headless": true,
+    "livestream": false,
+    "world_state_store": "",
+    "camera_idle_sec": 0.5,
+    "real_time": true,
+    "physics_dt": 0.008333333333333333,
+    "rendering_dt": 0.06666666666666667,
+    "usd_stage": "${packages.archive.dishwasher-loading-scene}/stage.usdc",
+    "props": [
+     {
+      "name": "dinner_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/dinner_a.usdc",
+      "position": [
+       0.27721,
+       -0.41442,
+       0.33238
+      ],
+      "orientation_wxyz": [
+       0.7356035,
+       0.2364768,
+       -0.551098,
+       -0.3150512
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "dinner_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/dinner_b.usdc",
+      "position": [
+       0.30919,
+       -0.41442,
+       0.33238
+      ],
+      "orientation_wxyz": [
+       0.4949181,
+       -0.4710929,
+       -0.3711481,
+       0.6287898
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "dinner_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/dinner_a.usdc",
+      "position": [
+       0.14024,
+       0.27901,
+       0.9
+      ],
+      "orientation_wxyz": [
+       0.8991863,
+       -2e-07,
+       1e-07,
+       0.4375661
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "dinner_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/dinner_b.usdc",
+      "position": [
+       0.14157,
+       0.27845,
+       0.90782
+      ],
+      "orientation_wxyz": [
+       0.2385523,
+       -1.48e-05,
+       -9.33e-05,
+       0.9711297
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "dinner_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/dinner_a.usdc",
+      "position": [
+       0.14255,
+       0.27819,
+       0.91565
+      ],
+      "orientation_wxyz": [
+       -0.1551767,
+       -0.0003902,
+       0.0003669,
+       0.9878866
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "dinner_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/dinner_b.usdc",
+      "position": [
+       0.44659,
+       0.29577,
+       0.9
+      ],
+      "orientation_wxyz": [
+       0.5796354,
+       -2e-07,
+       1e-07,
+       0.8148759
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "dinner_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/dinner_a.usdc",
+      "position": [
+       0.44646,
+       0.29467,
+       0.9078
+      ],
+      "orientation_wxyz": [
+       0.2996998,
+       -6.7e-06,
+       1e-07,
+       0.9540336
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "side_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/side_a.usdc",
+      "position": [
+       0.48668,
+       -0.16006,
+       0.29989
+      ],
+      "orientation_wxyz": [
+       0.7955891,
+       0.1447309,
+       -0.5496066,
+       -0.2098177
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "side_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/side_b.usdc",
+      "position": [
+       0.1312,
+       0.28427,
+       0.92342
+      ],
+      "orientation_wxyz": [
+       -0.119544,
+       -0.0003022,
+       0.0002586,
+       0.9928288
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "side_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/side_a.usdc",
+      "position": [
+       0.43934,
+       0.28897,
+       0.9156
+      ],
+      "orientation_wxyz": [
+       0.7079173,
+       5.2e-06,
+       -1.42e-05,
+       -0.7062953
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "side_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/side_b.usdc",
+      "position": [
+       0.92554,
+       0.28321,
+       0.7
+      ],
+      "orientation_wxyz": [
+       0.9955399,
+       2e-07,
+       1e-07,
+       -0.0943416
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "bowl_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/bowl_a.usdc",
+      "position": [
+       0.2003,
+       -0.15999,
+       0.31925
+      ],
+      "orientation_wxyz": [
+       -0.0985033,
+       0.8563765,
+       -0.177705,
+       0.4746971
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "bowl_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/bowl_a.usdc",
+      "position": [
+       -0.17439,
+       0.2697,
+       0.9
+      ],
+      "orientation_wxyz": [
+       0.9981695,
+       4.9e-06,
+       6e-07,
+       -0.0604781
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     },
+     {
+      "name": "bowl_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.dishwasher-loading-scene}/bowl_a.usdc",
+      "position": [
+       -0.17425,
+       0.26976,
+       0.912
+      ],
+      "orientation_wxyz": [
+       -0.1290785,
+       -1.38e-05,
+       -3.58e-05,
+       0.9916344
+      ],
+      "world_state": false,
+      "ccd": "swept"
+     }
+    ]
+   }
+  },
+  {
+   "name": "view-kitchen",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 1550.0,
+     "y": -2050.0,
+     "z": 1950.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.42,
+     0.05,
+     0.62
+    ],
+    "fov_deg": 62,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-rack",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 330.0,
+     "y": -950.0,
+     "z": 1250.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.33,
+     -0.29,
+     0.27
+    ],
+    "fov_deg": 48,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-counter",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 480.0,
+     "y": -420.0,
+     "z": 1980.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.48,
+     0.3,
+     0.88
+    ],
+    "fov_deg": 66,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-side",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -750.0,
+     "y": -1000.0,
+     "z": 950.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.33,
+     -0.28,
+     0.3
+    ],
+    "fov_deg": 45,
+    "width": 1280,
+    "height": 720
+   }
+  }
+ ],
+ "services": [
+  {
+   "name": "loading",
+   "api": "rdk:service:generic",
+   "model": "YOUR_NAMESPACE:YOUR_MODULE:loading",
+   "attributes": {
+    "world": "sim-world"
+   }
+  }
+ ]
+}
